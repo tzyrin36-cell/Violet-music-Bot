@@ -1,4 +1,4 @@
-# T3zzY-music-Bot
+# Anhmeahg-music-Bot
 
 | Command | What it does |
 | --- | --- |
